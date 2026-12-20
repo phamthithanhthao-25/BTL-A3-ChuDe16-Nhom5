@@ -4,7 +4,6 @@
 #include <string>
 #include <vector>
 
-// Cac ham nhap du lieu (dinh nghia trong file chinh baiA3.cpp)
 std::string nhapChuoi(std::string thongBao);
 int nhapSoNguyen(std::string thongBao, int min, int max);
 
@@ -26,7 +25,6 @@ public:
     bool operator<(const ThiSinh& other) const;
 };
 
-// ==================== THI SINH CA NHAN ====================
 
 class ThiSinhCaNhan : public ThiSinh {
 protected:
@@ -39,7 +37,6 @@ public:
     void xuat() const;
 };
 
-// ==================== THI SINH DOI ====================
 
 class ThiSinhDoi : public ThiSinhCaNhan {
 private:
