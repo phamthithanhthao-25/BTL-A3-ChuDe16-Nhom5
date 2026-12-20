@@ -3,8 +3,6 @@
 #include <iomanip>
 using namespace std;
 
-// ==================== ThiSinh ====================
-
 ThiSinh::ThiSinh() : conThi(true) {}
 
 ThiSinh::~ThiSinh() {}
@@ -33,7 +31,6 @@ bool ThiSinh::operator<(const ThiSinh& other) const {
     return tongDiem() > other.tongDiem();
 }
 
-// ==================== ThiSinhCaNhan ====================
 
 string ThiSinhCaNhan::tenLoai() const {
     return "Ca nhan";
@@ -55,8 +52,6 @@ void ThiSinhCaNhan::xuat() const {
     cout << "Gioi tinh: " << gioiTinh << '\n';
     cout << "Truong hoc: " << truongHoc << '\n';
 }
-
-// ==================== ThiSinhDoi ====================
 
 string ThiSinhDoi::tenLoai() const {
     return "Thi sinh doi";
